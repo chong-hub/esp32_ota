@@ -1,5 +1,5 @@
-﻿{
-  "version": "1.0.2",
-  "url": "https://raw.githubusercontent.com/chong-hub/esp32_ota/main/esp32_qr_code_1.0.2.bin",
-  "sha256": "3b2885ba9454095d636001a83b9ca919d6eb89a31036e2043dbf2e6028f31413"
+{
+    "version":  "1.0.2",
+    "url":  "https://raw.githubusercontent.com/chong-hub/esp32_ota/main/esp32_qr_code.bin",
+    "sha256":  "9cc25e794985ab9e46b3072333d6880b60f016371602e2f7a49bf8c204d67044"
 }
